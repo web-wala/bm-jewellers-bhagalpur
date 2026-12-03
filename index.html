@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B.M. Jewellers — Gold &amp; Silver Jewellery Since 1952, Bhagalpur</title>
+<meta name="description" content="B.M. Jewellers, Sonapatti, Bhagalpur — 916 hallmarked gold (22K, HUID) & silver jewellery since 1952. Necklaces, earrings, rings, bangles. Browse the collection & order on WhatsApp.">
+<style>
+  :root{--navy:#101e33;--navy-deep:#0a1424;--navy-soft:#1b2f4d;--rose:#b76e79;--rose-deep:#9a5560;--rose-light:#e8c4c0;--blush:#fbf6f1;--cream:#f4e9e2;--ink:#23272e;--muted:#6d6a66;--line:#e8d9d2;--gold-soft:#d9a441;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--blush);color:var(--ink);line-height:1.6}
+  a{color:inherit}
+  .topbar{background:var(--navy-deep);color:var(--rose-light);text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+  .topbar b{color:#fff}
+  header{position:sticky;top:0;z-index:50;background:rgba(16,30,51,.97);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:12px 22px;box-shadow:0 2px 14px rgba(0,0,0,.35)}
+  .logo{font-size:23px;letter-spacing:.06em;font-weight:bold;line-height:1.1}
+  .logo span{color:var(--rose-light);font-style:italic}
+  .logo small{display:block;font-size:10px;letter-spacing:.34em;color:var(--rose-light);font-weight:normal;margin-top:2px}
+  nav a{color:#e9e4df;text-decoration:none;margin:0 12px;font-size:15px}
+  nav a:hover{color:var(--rose-light)}
+  .cart-btn{background:var(--rose);color:#fff;border:none;padding:10px 18px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:15px;font-family:inherit}
+  .cart-btn:hover{background:var(--rose-deep)}
+  .hero{position:relative;min-height:560px;display:flex;align-items:flex-end;justify-content:flex-start;color:#fff;background:#111 url('https://images.unsplash.com/photo-1506630448388-4e683c67ddb0?w=1600&q=80&auto=format&fit=crop') center/cover no-repeat}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,36,.15) 0%,rgba(10,20,36,.55) 55%,rgba(10,20,36,.88) 100%)}
+  .hero-inner{position:relative;z-index:2;padding:70px 26px 56px;max-width:860px}
+  .eyebrow{font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose-light)}
+  .hero h1{font-size:clamp(38px,6.5vw,64px);line-height:1.08;margin:12px 0 8px;font-weight:normal}
+  .hero h1 em{color:var(--rose-light);font-style:italic}
+  .hero p{font-size:19px;margin:14px 0 26px;color:#f2ece6;max-width:620px}
+  .btn{display:inline-block;background:var(--rose);color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:17px;border:none;cursor:pointer;font-family:inherit}
+  .btn:hover{background:var(--rose-deep)}
+  .btn.ghost{background:transparent;color:#fff;border:2px solid var(--rose-light)}
+  .btn.ghost:hover{background:rgba(183,110,121,.25)}
+  .btn.navy{background:var(--navy);color:#fff}
+  .btn.navy:hover{background:var(--navy-soft)}
+  .trust{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding:26px 16px;background:var(--cream);border-bottom:1px solid var(--line)}
+  .trust .badge{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 20px;min-width:210px;text-align:center}
+  .trust .badge b{display:block;color:var(--navy);font-size:17px}
+  .trust .badge span{font-size:14px;color:var(--muted)}
+  section{padding:58px 20px;max-width:1180px;margin:0 auto}
+  h2{text-align:center;font-size:33px;margin-bottom:6px;color:var(--navy);font-weight:normal}
+  h2 em{color:var(--rose);font-style:italic}
+  .sub{text-align:center;color:var(--muted);margin-bottom:30px;font-size:16px}
+  .rose-rule{width:70px;height:3px;background:var(--rose);margin:12px auto 24px}
+  .cat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-bottom:8px}
+  .cat-card{position:relative;border-radius:16px;overflow:hidden;height:190px;cursor:pointer;border:none;padding:0;font-family:inherit}
+  .cat-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .cat-card:hover img{transform:scale(1.06)}
+  .cat-card span{position:absolute;inset:auto 0 0 0;padding:34px 10px 12px;background:linear-gradient(transparent,rgba(10,20,36,.85));color:#fff;font-size:18px;text-align:center}
+  .filters{text-align:center;margin:28px 0 26px}
+  .filters button{border:1px solid var(--rose);background:#fff;color:var(--rose-deep);padding:9px 20px;margin:4px;border-radius:30px;cursor:pointer;font-size:15px;font-family:inherit}
+  .filters button.active,.filters button:hover{background:var(--rose);color:#fff}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
+  .card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 2px 12px rgba(16,30,51,.07);display:flex;flex-direction:column}
+  .card img{width:100%;height:230px;object-fit:cover;display:block}
+  .card-body{padding:16px;display:flex;flex-direction:column;flex:1}
+  .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose-deep);font-weight:bold}
+  .card h3{font-size:20px;margin:6px 0 4px;color:var(--navy)}
+  .card p.desc{font-size:14px;color:var(--muted);flex:1}
+  .price{font-size:18px;font-weight:bold;margin:12px 0 4px;color:var(--navy)}
+  .price small{font-size:13px;color:var(--muted);font-weight:normal}
+  .add-btn{background:var(--navy);color:var(--rose-light);border:none;padding:11px;border-radius:8px;cursor:pointer;font-size:15px;font-family:inherit;margin-top:10px}
+  .add-btn:hover{background:var(--navy-soft)}
+  .note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
+  .story{background:var(--navy);color:#e9e4df;border-radius:18px;padding:40px 30px;text-align:center}
+  .story h2{color:#fff}
+  .story h2 em{color:var(--rose-light)}
+  .story p{max-width:640px;margin:0 auto 14px;font-size:17px}
+  .story .since{font-size:52px;color:var(--rose-light);font-style:italic;line-height:1.1}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+  @media(max-width:760px){.two-col{grid-template-columns:1fr}nav{display:none}}
+  .hours{width:100%;border-collapse:collapse}
+  .hours td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:16px}
+  .hours tr.today td{font-weight:bold;color:var(--navy);background:#f7e9e6}
+  .open-pill{display:inline-block;padding:6px 16px;border-radius:30px;font-weight:bold;font-size:15px;margin-bottom:14px}
+  .open-pill.open{background:#e2f2e4;color:#1d6b1d}
+  .open-pill.closed{background:#fbe7e7;color:#9b1c1c}
+  form label{display:block;font-weight:bold;margin:12px 0 4px;color:var(--navy)}
+  form input,form select,form textarea{width:100%;padding:12px;border:1px solid #d8c3ba;border-radius:8px;font-size:16px;font-family:inherit;background:#fff}
+  .call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+  .contact-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:26px}
+  .contact-box h3{color:var(--navy);font-size:21px;margin-bottom:8px}
+  .contact-box p{margin:6px 0;font-size:16px}
+  footer{background:var(--navy-deep);color:#c9c2bb;padding:36px 20px;text-align:center;font-size:14px}
+  footer a{color:var(--rose-light)}
+  .drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100%;background:#fff;box-shadow:-4px 0 24px rgba(0,0,0,.3);z-index:100;transition:right .3s;display:flex;flex-direction:column}
+  .drawer.open{right:0}
+  .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:18px;background:var(--navy);color:#fff}
+  .drawer-head button{background:none;border:none;color:#fff;font-size:22px;cursor:pointer}
+  .drawer-body{flex:1;overflow-y:auto;padding:16px}
+  .cart-item{display:flex;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}
+  .cart-item img{width:70px;height:70px;object-fit:cover;border-radius:8px}
+  .cart-item h4{font-size:16px;color:var(--navy)}
+  .qty{display:flex;align-items:center;gap:8px;margin-top:6px}
+  .qty button{width:28px;height:28px;border:1px solid var(--rose);background:#fff;border-radius:6px;cursor:pointer;font-size:16px}
+  .remove{color:#9b1c1c;background:none;border:none;cursor:pointer;font-size:13px;text-decoration:underline;margin-top:4px}
+  .drawer-foot{padding:18px;border-top:1px solid var(--line)}
+  .total-row{display:flex;justify-content:space-between;font-size:18px;font-weight:bold;margin-bottom:14px;color:var(--navy)}
+  .drawer-foot .btn{width:100%;text-align:center}
+  .empty{text-align:center;color:var(--muted);padding:30px 0}
+  .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy-deep);color:var(--rose-light);padding:12px 22px;border-radius:30px;z-index:200;display:none;font-size:15px}
+  .wa-float{position:fixed;bottom:20px;right:20px;z-index:90;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<div class="topbar"><b>Since 1952</b> &nbsp;•&nbsp; 916 Hallmarked Gold &nbsp;•&nbsp; HUID Certified &nbsp;•&nbsp; Sonapatti, Bhagalpur</div>
+
+<header>
+  <div class="logo">B.M. <span>JEWELLERS</span><small>BHAGALPUR • SINCE 1952</small></div>
+  <nav>
+    <a href="#collection">Collection</a>
+    <a href="#heritage">Our Heritage</a>
+    <a href="#visit">Visit Us</a>
+    <a href="#enquiry">Enquiry</a>
+  </nav>
+  <button class="cart-btn" onclick="openCart()">🛒 Cart (<span id="cart-count">0</span>)</button>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Sonapatti • Bhagalpur • Since 1952</div>
+    <h1>Trust. Tradition.<br><em>Timeless Beauty.</em></h1>
+    <p>916 hallmarked gold aur silver jewellery — teen peedhiyon ka bharosa. Necklace, earrings, rings aur bangles — photo dekhiye, pasand kijiye, WhatsApp par order kijiye.</p>
+    <a class="btn" href="#collection">Browse Collection ↓</a>
+    <a class="btn ghost" href="https://wa.me/919473034112?text=Namaste%2C%20mujhe%20B.M.%20Jewellers%20ke%20collection%20ke%20baare%20mein%20jaanna%20hai." target="_blank" rel="noopener">WhatsApp Us</a>
+    <p style="font-size:13px;margin-top:18px;color:#ddd6d0">Sample photo — actual designs in store may vary</p>
+  </div>
+</div>
+
+<div class="trust">
+  <div class="badge"><b>Since 1952</b><span>70+ saal ka bharosa, Bhagalpur</span></div>
+  <div class="badge"><b>916 Hallmark Gold</b><span>22K gold, HUID certified</span></div>
+  <div class="badge"><b>Gold • Silver</b><span>Necklaces, earrings, rings, bangles</span></div>
+  <div class="badge"><b>WhatsApp Order</b><span>Photo dekh ke seedha order karein</span></div>
+</div>
+
+<section id="collection">
+  <h2>Shop by <em>Category</em></h2>
+  <div class="rose-rule"></div>
+  <div class="cat-row">
+    <button class="cat-card" onclick="filterCat('necklaces',null);document.getElementById('product-grid').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1611085583191-a3b181a88401?w=600&q=80&auto=format&fit=crop" alt="Necklaces — sample photo" loading="lazy"><span>Necklaces</span></button>
+    <button class="cat-card" onclick="filterCat('earrings',null);document.getElementById('product-grid').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1610694955371-d4a3e0ce4b52?w=600&q=80&auto=format&fit=crop" alt="Earrings — sample photo" loading="lazy"><span>Earrings</span></button>
+    <button class="cat-card" onclick="filterCat('rings',null);document.getElementById('product-grid').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1608042314453-ae338d80c427?w=600&q=80&auto=format&fit=crop" alt="Rings — sample photo" loading="lazy"><span>Rings</span></button>
+    <button class="cat-card" onclick="filterCat('bangles',null);document.getElementById('product-grid').scrollIntoView({behavior:'smooth'})"><img src="https://images.unsplash.com/photo-1598560917505-59a3ad559071?w=600&q=80&auto=format&fit=crop" alt="Bangles — sample photo" loading="lazy"><span>Bangles</span></button>
+  </div>
+  <h2 style="margin-top:44px">The <em>Collection</em></h2>
+  <div class="rose-rule"></div>
+  <p class="sub">Add pieces to your cart and order directly on WhatsApp. All prices are on enquiry — final price depends on the day's gold &amp; silver rate, weight and making charges.</p>
+  <div class="filters">
+    <button class="active" onclick="filterCat('all',this)">All</button>
+    <button onclick="filterCat('gold',this)">Gold</button>
+    <button onclick="filterCat('silver',this)">Silver</button>
+    <button onclick="filterCat('necklaces',this)">Necklaces</button>
+    <button onclick="filterCat('earrings',this)">Earrings</button>
+    <button onclick="filterCat('rings',this)">Rings</button>
+    <button onclick="filterCat('bangles',this)">Bangles</button>
+  </div>
+  <div class="grid" id="product-grid"></div>
+  <p class="note">* Price on Enquiry — confirm the day's rate and final price on WhatsApp before ordering. All photos are sample photos.</p>
+</section>
+
+<section id="heritage">
+  <div class="story">
+    <div class="since">Since 1952</div>
+    <h2>Three Generations of <em>Trust</em></h2>
+    <div class="rose-rule"></div>
+    <p>B.M. Jewellers, Sonapatti, Bhagalpur — 1952 se Bhagalpur ke parivaaron ke khaas palon ka hissa. Shaadi, sagai, tyohaar ya tohfa — har design mein wahi purani karigari aur wahi bharosa.</p>
+    <p>916 hallmarked 22K gold, HUID certified — aur silver jewellery, dono ek hi chhat ke neeche.</p>
+    <a class="btn" href="https://wa.me/919473034112?text=Namaste%2C%20mujhe%20B.M.%20Jewellers%20ke%20collection%20ki%20poori%20list%20chahiye." target="_blank" rel="noopener">Full Collection on WhatsApp</a>
+  </div>
+</section>
+
+<section id="visit">
+  <h2>Visit the <em>Store</em></h2>
+  <div class="rose-rule"></div>
+  <div class="two-col">
+    <div>
+      <span class="open-pill" id="open-pill">Checking hours…</span>
+      <table class="hours" id="hours-table"></table>
+      <p style="margin-top:14px"><b>Address:</b> Sonapatti, Sundermani Katra, SonaPatti Rd, Bhagalpur, Bihar — near Sundarmani Market</p>
+      <p><b>Phone:</b> <a href="tel:+919473034112">+91 94730 34112</a><br>
+      <b>Instagram:</b> <a href="https://www.instagram.com/bmjewellers_bgp" target="_blank" rel="noopener">@bmjewellers_bgp</a></p>
+      <div class="call-row">
+        <a class="btn" href="tel:+919473034112">📞 Call the Store</a>
+        <a class="btn navy" href="https://www.google.com/maps/search/?api=1&amp;query=B.M.+Jewellers+Sonapatti+Bhagalpur" target="_blank" rel="noopener">Get Directions →</a>
+      </div>
+      <div class="contact-box">
+        <h3>Contact B.M. Jewellers</h3>
+        <p><b>Main Store:</b> Sonapatti, Sundermani Katra, SonaPatti Rd, Bhagalpur — <a href="tel:+919473034112">+91 94730 34112</a></p>
+        <p><b>2nd branch:</b> GC Banerjee Rd, Bhagalpur — <a href="tel:+919693340270">96933 40270</a></p>
+        <p><b>WhatsApp orders:</b> <a href="https://wa.me/919473034112" target="_blank" rel="noopener">wa.me/919473034112</a></p>
+        <p><b>Hours:</b> Mon–Sat 10:00 AM – 8:00 PM; Sun 11:00 AM – 5:00 PM</p>
+      </div>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=900&q=80&auto=format&fit=crop" alt="Gold jewellery — sample photo" style="width:100%;border-radius:16px">
+      <p style="font-size:13px;color:var(--muted);margin-top:6px">Sample photo</p>
+      <p style="margin-top:14px">Dukaan par aaiye — gold aur silver jewellery, sab kuch ek hi jagah. Sonapatti, Sundermani Katra, Sundarmani Market ke paas, Bhagalpur.</p>
+    </div>
+  </div>
+</section>
+
+<section id="enquiry">
+  <h2>Send an <em>Enquiry</em></h2>
+  <div class="rose-rule"></div>
+  <p class="sub">Fill this in — it opens WhatsApp with your message ready to send to B.M. Jewellers.</p>
+  <form onsubmit="return sendEnquiry(event)" style="max-width:640px;margin:0 auto">
+    <label for="f-name">Your Name</label>
+    <input id="f-name" type="text" required placeholder="e.g. Ramesh Kumar">
+    <label for="f-phone">Your Phone Number</label>
+    <input id="f-phone" type="tel" required placeholder="e.g. 98765 43210">
+    <label for="f-interest">I am interested in</label>
+    <select id="f-interest">
+      <option>Gold necklace</option>
+      <option>Gold earrings</option>
+      <option>Gold ring</option>
+      <option>Gold bangles</option>
+      <option>Silver jewellery</option>
+      <option>Other / general enquiry</option>
+    </select>
+    <label for="f-msg">Your Message</label>
+    <textarea id="f-msg" rows="4" placeholder="e.g. Mujhe gold necklace ke designs dekhne hain…"></textarea>
+    <button class="btn" type="submit" style="width:100%;margin-top:18px">Send Enquiry on WhatsApp →</button>
+  </form>
+</section>
+
+<footer>
+  <p><b style="color:var(--rose-light)">B.M. JEWELLERS</b> — Gold &amp; Silver Jewellery Since 1952, Bhagalpur</p>
+  <p>Sonapatti, Sundermani Katra, SonaPatti Rd, Bhagalpur, Bihar • <a href="tel:+919473034112">+91 94730 34112</a> • <a href="https://www.instagram.com/bmjewellers_bgp" target="_blank" rel="noopener">@bmjewellers_bgp</a></p>
+  <p style="margin-top:10px">Demo website by Web Wala, Gaya. Prices on enquiry; photos are sample photos. Timings: Mon–Sat 10:00 AM – 8:00 PM; Sun 11:00 AM – 5:00 PM.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919473034112?text=Namaste%2C%20mujhe%20B.M.%20Jewellers%20se%20baat%20karni%20hai." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">✆</a>
+
+<div class="drawer" id="cart-drawer">
+  <div class="drawer-head"><h3 style="font-size:20px">Your Cart</h3><button onclick="closeCart()" aria-label="Close cart">✕</button></div>
+  <div class="drawer-body" id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Total</span><span>Price on Enquiry</span></div>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:12px">Final price depends on the day's rate, weight &amp; making charges — confirm on WhatsApp.</p>
+    <a class="btn" id="wa-order-btn" href="#" target="_blank" rel="noopener">Order on WhatsApp →</a>
+    <button class="add-btn" style="width:100%;margin-top:10px" onclick="clearCart()">Clear Cart</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+var WA = '919473034112';
+var PRODUCTS = [
+  {id:1, tags:['gold','necklaces'], name:'Gold Necklace — Temple Design', desc:'Traditional temple-work gold necklace — shaadi aur festive occasions ke liye.', img:'https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=900&q=80&auto=format&fit=crop'},
+  {id:2, tags:['gold','necklaces'], name:'Gold Bridal Necklace Set', desc:'Bridal gold necklace set — poora set, matching earrings ke saath.', img:'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=900&q=80&auto=format&fit=crop'},
+  {id:3, tags:['gold','earrings'], name:'Gold Jhumka Earrings', desc:'Classic gold jhumka earrings — festive aur daily wear dono ke liye.', img:'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=900&q=80&auto=format&fit=crop'},
+  {id:4, tags:['gold','necklaces'], name:'Gold Chain', desc:'Daily-wear gold chain — mazboot link designs, har length mein.', img:'https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=900&q=80&auto=format&fit=crop'},
+  {id:5, tags:['gold','rings'], name:'Gold Ring', desc:'Elegant gold ring — daily wear aur occasion designs dukaan par.', img:'https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=900&q=80&auto=format&fit=crop'},
+  {id:6, tags:['gold','necklaces'], name:'Gold Pendant — Filigree', desc:'Haath se bana hua intricate filigree gold pendant.', img:'https://images.unsplash.com/photo-1589128777073-263566ae5e4d?w=900&q=80&auto=format&fit=crop'},
+  {id:7, tags:['silver','necklaces'], name:'Silver Necklace', desc:'Elegant silver necklace with pendant — lightweight, premium finish.', img:'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900&q=80&auto=format&fit=crop'},
+  {id:8, tags:['silver','bangles'], name:'Silver Bangles (Set)', desc:'Polished silver bangles set — everyday aur occasion wear.', img:'https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?w=900&q=80&auto=format&fit=crop'},
+  {id:9, tags:['silver'], name:'Silver Payal (Anklets)', desc:'Traditional silver payal — gifting aur daily wear ke liye.', img:'https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=900&q=80&auto=format&fit=crop'},
+  {id:10, tags:['gold','bangles'], name:'Gold Bangles (Pair)', desc:'Traditional gold bangles — daily wear se shaadi tak, har size mein.', img:'https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=900&q=80&auto=format&fit=crop'},
+  {id:11, tags:['gold','earrings'], name:'Gold Stud Earrings', desc:'Simple aur elegant gold studs — roz pehenne ke liye.', img:'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=900&q=80&auto=format&fit=crop'},
+  {id:12, tags:['gold','rings'], name:'Gold Wedding Rings', desc:'Wedding aur engagement gold rings — classic aur modern designs.', img:'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=900&q=80&auto=format&fit=crop'}
+];
+var HOURS = [
+  {day:'Monday', open:600, close:1200},
+  {day:'Tuesday', open:600, close:1200},
+  {day:'Wednesday', open:600, close:1200},
+  {day:'Thursday', open:600, close:1200},
+  {day:'Friday', open:600, close:1200},
+  {day:'Saturday', open:600, close:1200},
+  {day:'Sunday', open:660, close:1020}
+];
+var cart = [];
+function findProduct(id){ for(var i=0;i<PRODUCTS.length;i++){ if(PRODUCTS[i].id===id) return PRODUCTS[i]; } return null; }
+function cartCount(){ var c=0; for(var i=0;i<cart.length;i++){ c+=cart[i].qty; } return c; }
+function addToCart(id){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart[i].qty++; renderCart(); return; } } cart.push({id:id, qty:1}); renderCart(); }
+function changeQty(id, d){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart[i].qty+=d; if(cart[i].qty<=0){ cart.splice(i,1); } renderCart(); return; } } }
+function removeItem(id){ for(var i=0;i<cart.length;i++){ if(cart[i].id===id){ cart.splice(i,1); renderCart(); return; } } }
+function clearCart(){ cart=[]; renderCart(); }
+function tagLabel(tags){ var parts=[]; for(var i=0;i<tags.length;i++){ parts.push(tags[i].charAt(0).toUpperCase()+tags[i].slice(1)); } return parts.join(' • '); }
+function waOrderText(){
+  var lines=['Namaste, main B.M. Jewellers se order karna chahta/chahti hoon:',''];
+  for(var i=0;i<cart.length;i++){ var p=findProduct(cart[i].id); if(p) lines.push('• '+p.name+' x '+cart[i].qty); }
+  lines.push('','Kripya price aur availability confirm karein.');
+  return lines.join('\n');
+}
+function renderProducts(filter){
+  var grid=document.getElementById('product-grid'); if(!grid) return;
+  var html='';
+  for(var i=0;i<PRODUCTS.length;i++){
+    var p=PRODUCTS[i];
+    if(filter && filter!=='all' && p.tags.indexOf(filter)===-1) continue;
+    html+='<div class="card"><img src="'+p.img+'" alt="'+p.name+' — sample photo" loading="lazy">'
+      +'<div class="card-body"><span class="tag">'+tagLabel(p.tags)+' • Sample photo</span>'
+      +'<h3>'+p.name+'</h3><p class="desc">'+p.desc+'</p>'
+      +'<div class="price">Price on Enquiry</div>'
+      +'<button class="add-btn" onclick="addToCart('+p.id+');showToast(\'Added to cart\')">Add to Cart</button></div></div>';
+  }
+  grid.innerHTML=html;
+}
+function filterCat(cat, btn){
+  var btns=document.querySelectorAll('.filters button');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.remove('active'); }
+  if(btn) btn.classList.add('active');
+  renderProducts(cat);
+}
+function renderCart(){
+  var cc=document.getElementById('cart-count'); if(cc) cc.textContent=cartCount();
+  var box=document.getElementById('cart-items'); if(!box) return;
+  if(cart.length===0){
+    box.innerHTML='<p class="empty">Your cart is empty.<br>Add pieces from the collection to order on WhatsApp.</p>';
+  } else {
+    var html='';
+    for(var i=0;i<cart.length;i++){
+      var p=findProduct(cart[i].id); if(!p) continue;
+      html+='<div class="cart-item"><img src="'+p.img+'" alt="'+p.name+'">'
+        +'<div style="flex:1"><h4>'+p.name+'</h4><div>Price on Enquiry</div>'
+        +'<div class="qty"><button onclick="changeQty('+p.id+',-1)">−</button><span>'+cart[i].qty+'</span><button onclick="changeQty('+p.id+',1)">+</button></div>'
+        +'<button class="remove" onclick="removeItem('+p.id+')">Remove</button></div></div>';
+    }
+    box.innerHTML=html;
+  }
+  var wa=document.getElementById('wa-order-btn');
+  if(wa){
+    if(cart.length===0){ wa.href='#'; wa.onclick=function(e){ e.preventDefault(); showToast('Cart is empty — add a piece first'); return false; }; }
+    else { wa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(waOrderText()); wa.onclick=null; }
+  }
+}
+function openCart(){ document.getElementById('cart-drawer').classList.add('open'); }
+function closeCart(){ document.getElementById('cart-drawer').classList.remove('open'); }
+function showToast(msg){ var t=document.getElementById('toast'); if(!t) return; t.textContent=msg; t.style.display='block'; setTimeout(function(){ t.style.display='none'; },1800); }
+function sendEnquiry(e){
+  e.preventDefault();
+  var name=document.getElementById('f-name').value.trim();
+  var phone=document.getElementById('f-phone').value.trim();
+  var interest=document.getElementById('f-interest').value;
+  var msg=document.getElementById('f-msg').value.trim();
+  var text='Namaste, main '+name+' hoon ('+phone+').\nInterest: '+interest+'\n'+(msg?('Message: '+msg):'');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank');
+  return false;
+}
+function fmtTime(mins){ var h=Math.floor(mins/60); var m=mins%60; var ap=h>=12?'PM':'AM'; var hh=h%12; if(hh===0) hh=12; return hh+':'+(m<10?'0':'')+m+' '+ap; }
+function renderHours(){
+  var tbl=document.getElementById('hours-table'); if(!tbl) return;
+  var now=new Date(); var today=now.getDay();
+  var mins=now.getHours()*60+now.getMinutes();
+  var html='';
+  for(var i=0;i<HOURS.length;i++){
+    var idx=(i+1)%7;
+    var h=HOURS[i];
+    html+='<tr'+(idx===today?' class="today"':'')+'><td>'+h.day+(idx===today?' (Today)':'')+'</td><td>'+fmtTime(h.open)+' – '+fmtTime(h.close)+'</td></tr>';
+  }
+  tbl.innerHTML=html;
+  var pill=document.getElementById('open-pill');
+  if(pill){
+    var h=HOURS[(today+6)%7];
+    var open=mins>=h.open && mins<h.close;
+    pill.textContent=open?('● Open Now — closes '+fmtTime(h.close)):('● Closed Now — opens '+fmtTime(h.open));
+    pill.className='open-pill '+(open?'open':'closed');
+  }
+}
+renderProducts('all');
+renderCart();
+renderHours();
+</script>
+</body>
+</html>
